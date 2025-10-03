@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Varuna Nikam Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        .navbar {
+            background: #333;
+            padding: 1em;
+            display: flex;
+            gap: 2em;
+        }
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2em auto;
+            background: #fff;
+            padding: 2em;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .highlight {
+            background: #ffd700;
+            padding: 0.2em 0.6em;
+            border-radius: 6px;
+            color: #222;
+            font-size: 2em;
+            font-weight: bold;
+            display: inline-block;
+        }
+        .projects {
+            margin-top: 2em;
+        }
+        .project-list {
+            list-style: none;
+            padding: 0;
+        }
+        .project-list li {
+            background: #eaeaea;
+            margin-bottom: 1em;
+            padding: 1em;
+            border-radius: 4px;
+        }
+        .project-title {
+            font-weight: bold;
+            color: #333;
+        }
+        .project-desc {
+            margin-top: 0.3em;
+            color: #555;
+            font-size: 0.98em;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#java">Java</a>
+        <a href="#php">PHP</a>
+        <a href="#python">Python</a>
+    </nav>
+    <div class="container">
+        <h1><span class="highlight">Varuna Nikam</span></h1>
+        <div class="projects">
+            <h2 id="java">Java Projects</h2>
+            <ul class="project-list">
+                <li>
+                    <span class="project-title">Student Management System</span>
+                    <div class="project-desc">A desktop application to manage student records, grades, and attendance efficiently.</div>
+                </li>
+                <li>
+                    <span class="project-title">Inventory Tracker</span>
+                    <div class="project-desc">Tracks stock levels, orders, and deliveries for small businesses using a user-friendly interface.</div>
+                </li>
+            </ul>
+            <h2 id="php">PHP Projects</h2>
+            <ul class="project-list">
+                <li>
+                    <span class="project-title">Online Shopping Cart</span>
+                    <div class="project-desc">A web-based platform for browsing products, adding items to cart, and secure checkout.</div>
+                </li>
+                <li>
+                    <span class="project-title">Blog Platform</span>
+                    <div class="project-desc">Allows users to create, edit, and publish blog posts with comments and user authentication.</div>
+                </li>
+            </ul>
+            <h2 id="python">Python Projects</h2>
+            <ul class="project-list">
+                <li>
+                    <span class="project-title">Data Analysis Tool</span>
+                    <div class="project-desc">Processes and visualizes large datasets to uncover trends and insights using Python libraries.</div>
+                </li>
+                <li>
+                    <span class="project-title">Weather App</span>
+                    <div class="project-desc">Fetches and displays real-time weather information for any city using public APIs.</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
